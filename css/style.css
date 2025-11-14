@@ -1,0 +1,166 @@
+/* Reset + base */
+* { box-sizing: border-box; margin:0; padding:0; }
+html,body { height:100%; font-family: "Poppins", sans-serif; background:#f4fff7; color:#123524; }
+
+/* NAVBAR (fixed) */
+/* NAVBAR (fixed) */
+.navbar { 
+  position:fixed; 
+  top:0; left:0; 
+  width:100%; 
+  background:#2e7d32; 
+  color:#fff; 
+  z-index:1000; 
+}
+
+.nav-inner { 
+  max-width:1100px; 
+  margin:0 auto; 
+  display:flex; 
+  align-items:center; 
+  justify-content:space-between; 
+  padding:12px 20px; 
+}
+
+.brand { 
+  display:flex; 
+  align-items:center; 
+  gap:10px; 
+}
+
+.logo { 
+  width:44px; 
+  height:44px; 
+  border-radius:8px; 
+  object-fit:cover; 
+}
+
+.brand-title { 
+  font-weight:700; 
+  color:#fff; 
+}
+
+.nav-links a { 
+  color:#fff; 
+  text-decoration:none; 
+  margin-left:18px; 
+  font-weight:600; 
+  padding:6px 8px; 
+  border-radius:6px;
+}
+
+.nav-links a:hover, 
+.nav-links a.active { 
+  background:rgba(255,255,255,0.08); 
+  color:#dff5e1; 
+}
+
+/* HAMBURGER ICON */
+.menu-icon {
+  display:none;
+  font-size:30px;
+  cursor:pointer;
+  color:white;
+}
+
+/* RESPONSIVE */
+@media (max-width:900px) {
+
+  .menu-icon {
+    display:block; /* show 3 lines */
+  }
+
+  /* hide menu initially */
+  .nav-links {
+    position:absolute;
+    top:70px;
+    right:20px;
+    background:#2e7d32;
+    display:none;
+    flex-direction:column;
+    padding:15px;
+    width:180px;
+    border-radius:10px;
+    gap:12px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.2);
+  }
+
+  /* show menu when activated */
+  .nav-links.show {
+    display:flex;
+  }
+
+  .nav-links a {
+    margin:0;
+  }
+}
+
+/* page spacing accounting for fixed navbar */
+.page { padding-top:80px; }
+
+/* HERO */
+.hero { display:flex; gap:30px; align-items:center; padding:40px 20px; max-width:1100px; margin:0 auto; }
+.hero-left { flex:1; }
+.banner-img { width:100%; max-width:520px; border-radius:12px; box-shadow:0 8px 24px rgba(18,53,36,0.08); }
+.hero-right { flex:1; }
+.hero-right h1 { color:#0f3b2f; font-size:2rem; margin-bottom:12px; }
+.hero-right p { color:#235238; margin-bottom:18px; }
+.btn { background:#2e7d32; color:#fff; padding:10px 16px; border-radius:8px; text-decoration:none; display:inline-block; border:none; cursor:pointer; }
+.btn.outline { background:transparent; color:#2e7d32; border:2px solid #2e7d32; margin-left:8px; }
+
+/* sections */
+.section { max-width:1100px; margin:30px auto; padding:0 20px; }
+.section-title { color:#0f3b2f; margin-bottom:60px;margin-left: 40%;; font-size:2rem; }
+
+/* mini-grid */
+.mini-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; }
+.mini-card { background:#fff; border-radius:10px; padding:10px; text-align:center; box-shadow:0 6px 18px rgba(18,53,36,0.04); }
+.mini-card img { width:100%; height:170px; object-fit:cover; border-radius:8px; }
+
+/* ABOUT layout (left scroll, right fixed) */
+.about-layout { display:flex; gap:30px; max-width:1100px; margin:20px auto; padding:0 20px; height:calc(100vh - 120px); }
+.about-left { width:60%; overflow-y:auto; padding-right:10px; }
+.about-left h1 { color:#0f3b2f; margin-bottom:10px; }
+.about-left p { line-height:1.6; margin-bottom:12px; color:#274b3b; }
+.about-right { width:40%; position:relative; }
+.about-right img { position:sticky; top:80px; width:100%; height:calc(100vh - 160px); object-fit:cover; border-radius:12px; box-shadow:0 8px 24px rgba(18,53,36,0.06); }
+
+/* PRODUCTS (grid of 16) */
+.product-grid { display:grid; gap:18px; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); }
+.product-card { background:#fff; border-radius:12px; padding:12px; text-align:center; box-shadow:0 8px 20px rgba(18,53,36,0.04); }
+.product-card img { width:100%; height:160px; object-fit:cover; border-radius:8px; }
+.product-card h3 { color:#0f3b2f; margin:8px 0 6px; }
+.price { color:#2e7d32; font-weight:700; }
+
+/* REVIEWS (cards side-by-side) */
+.review-grid { display:flex; flex-wrap:wrap; gap:16px; justify-content:center; }
+.review-card { width:280px; background:#fff; padding:16px;margin-bottom: 15px; border-radius:12px; box-shadow:0 8px 20px rgba(18,53,36,0.04); text-align:left; }
+.review-card p { font-style:italic; color:#274b3b; }
+.review-card .email { margin-top:15px;margin-bottom: 10px; color:#2e7d32; font-weight:600; }
+
+/* CONTACT */
+form { max-width:600px; margin:0 auto; display:flex; flex-direction:column; gap:12px; }
+input, textarea { padding:10px; border-radius:8px; border:1px solid #dfeee6; }
+.btn-primary { background:#2e7d32; color:white; padding:10px; border-radius:8px; border:none; cursor:pointer; }
+
+/* FOOTER */
+.site-footer { background:#eaf6ee; padding:24px 20px; margin-top:150px; }
+.footer-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:18px; max-width:1100px; margin:0 auto; }
+.footer-col h4 { color:#0f5b45; margin-bottom:8px; }
+.footer-col a, .footer-col p { color:#1b3a2f; text-decoration:none; margin-bottom:6px; display:block; }
+.footer-bottom { text-align:center; margin-top:14px; color:#2e7d32; }
+
+/* RESPONSIVE */
+@media (max-width:900px) {
+  .hero { flex-direction:column; text-align:center; }
+  .about-layout { flex-direction:column; height:auto; }
+  .about-right img { position:static; height:300px; }
+  .page { padding-top:100px; }
+}
+
+@media (max-width:500px) {
+  .nav-links a { margin-left:10px; font-size:14px; }
+  .banner-img { max-width:100%; }
+  .product-card img { height:140px; }
+  .review-card { width:100%; }
+}

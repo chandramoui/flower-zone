@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BloomZone — Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-inner">
+
+    <div class="brand">
+      <img src="images/logo.webp" alt="BloomZone logo" class="logo">
+      <span class="brand-title">Flowers Zone</span>
+    </div>
+
+    <!-- ⭐ 3 LINES (HAMBURGER) ⭐ -->
+    <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="review.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+  <main class="page contact-page">
+    <section class="section">
+      <h1 class="section-title">Contact Us</h1>
+
+      <form id="contactForm" onsubmit="return submitContactForm(event)">
+        <input id="name" type="text" placeholder="Your name" />
+        <input id="email" type="email" placeholder="Your email" />
+        <textarea id="message" rows="5"  placeholder="Your message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+    <script>
+function toggleMenu() {
+  document.querySelector(".nav-links").classList.toggle("show");
+}
+</script>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="reviews.html">Review</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Extra Links</h4>
+        <a href="#">My Account</a>
+        <a href="#">My Order</a>
+        <a href="#">My Favourite</a>
+      </div>
+      <div class="footer-col">
+        <h4>Locations</h4>
+        <p>India</p>
+        <p>Bangalore</p>
+        <p>Japan</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p>📞 +91 93465 64237</p>
+        <p>📧 saichandra0998@gmail.com</p>
+        <p>📍 Marathahalli, Bangalore - 560037</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      Created by <b>M.V.S.Chandramouli</b> | All rights reserved © 2025
+    </div>
+  </footer>
+
+</body>
+</html>
